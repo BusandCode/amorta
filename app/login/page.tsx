@@ -4,7 +4,7 @@ import { Suspense, useState } from "react";
 import { signIn } from "next-auth/react";
 import { useRouter, useSearchParams } from "next/navigation";
 import Link from "next/link";
-import { AuthShell } from "../components/auth/auth-shell"
+import { AuthShell } from "@/components/auth/auth-shell";
 
 function LoginForm() {
   const router = useRouter();

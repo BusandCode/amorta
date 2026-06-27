@@ -1,6 +1,6 @@
 import { redirect } from "next/navigation";
 import { auth } from "@/lib/auth";
-import { NavBar } from "../components/nav-bar"
+import { NavBar } from "@/components/nav-bar"
 
 export default async function DashboardLayout({ children }: { children: React.ReactNode }) {
   const session = await auth();
