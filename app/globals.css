@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --color-forest: #0c3b2e;
+  --color-leaf: #1fa15b;
+  --color-mint: #eaf7ef;
+  --color-paper: #ffffff;
+  --color-ink: #11201a;
+  --color-slate: #5c6b64;
+  --color-rust: #b3461f;
+
+  --font-display: var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
+  --font-body: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-plex-mono), ui-monospace, monospace;
+}
